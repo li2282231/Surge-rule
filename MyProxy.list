@@ -72,12 +72,14 @@ DOMAIN-SUFFIX,termius.com
 DOMAIN-SUFFIX,astral.sh
 DOMAIN-SUFFIX,rustdesk.com
 DOMAIN-SUFFIX,qnap.com
-DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,blackmagicdesign.com
 DOMAIN-SUFFIX,boy.wiki
 DOMAIN-SUFFIX,vtool.pro
 DOMAIN-SUFFIX,nodeseek.com
 DOMAIN-SUFFIX,civitai.com
 DOMAIN-SUFFIX,civitai.red
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,potplayer.tv
 DOMAIN-SUFFIX,kakaocdn.net
